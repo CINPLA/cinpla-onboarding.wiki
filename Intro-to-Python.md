@@ -1,7 +1,7 @@
 Python is a modern programming language which has become extremely popular in the scientific community. It is very easy to pick up even if you are completely new to programming! Here is a mini course in Python which is broken up into a number of notebooks (chapters).
 
 
-<img src="https://stackoverflow.blog/wp-content/uploads/2017/09/growth_major_languages-1-1400x1200.png" data-canonical-src="https://stackoverflow.blog/wp-content/uploads/2017/09/growth_major_languages-1-1400x1200.png" width="600" hspace="200" vspace="50"/>
+<img src="https://stackoverflow.blog/wp-content/uploads/2017/09/growth_major_languages-1-1400x1200.png" data-canonical-src="https://stackoverflow.blog/wp-content/uploads/2017/09/growth_major_languages-1-1400x1200.png" width="600" vspace="50"/>
 
 ## Contents
 
