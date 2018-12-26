@@ -10,48 +10,55 @@ In a terminal window one can write commands, and the line following the command 
 date
 ```
 
-and press enter, the output is the date and time. It is necessary to know some few
-terminal commands which are useful to know:
+and press enter, the output is the date and time. It is useful to know some few
+terminal commands:
 
 ### pwd 
-The current directory, also known as working directory, is where you are,
-which is equivalent to having a window open and viewing the files. In terminal you can find your working directory by typing:
+The current directory, also known as working directory, is where you are.
+This is equivalent to having a window open and viewing the files. In terminal you can find your working directory by typing:
+
 ```console
 pwd
 ```
+which stands for _print working directory_.
 
 ### ls
 To list the files and directories at your current working directory, type
+
 ```console
 ls
 ```
-which stands for “list files“.
+which stands for _list files_.
 
 
 ### mkdir
-In order to make a new folder i your current directory, you can type "mkdir"
+In order to make a new folder i your current directory, you can type _mkdir_
 (make directory) followed by the name you choose for the new folder, in this
-case "test"
+case "test":
+
 ```console
 mkdir test
 ```
 
 ### rmdir
-A folder can be removed using "rmdir" (remove directory) if the folder is
-empty, else use "rm -r":
+A folder can be removed using _rmdir_ (remove directory) if the folder is
+empty, else use _rm -r_:
+
 ```console
 rm -r
 ```
 
 ### cd
-You can go to another directory with "cd" (change directory). If for example
+You can go to another directory with _cd_ (change directory). If for example
 your current directory is "dir1" and a folder name "dir2" is in this directory
 and you want to go to "dir2" directory, you can type
+
 ```console
 cd dir2
 ```
 
 If you want go back to "dir1" from "dir2" you simply type:
+
 ```console
 cd ..
 ```
@@ -60,7 +67,7 @@ cd ..
 An empty file is created by typing:
 
 ```console
-touch  file
+touch file
 ```
 
 In this case a new file with "file" is created in the working directory. Note
@@ -70,16 +77,22 @@ the name; .tex,.py, .m etc..
 
 ### rm
 A file can be removed using "rm" (remove):
+
 ```console
 rm name_of_file
 ```
 
 ### mv
 In order to move files from one directory to another, type
-mv  name_of_file  destination
+
+```console
+mv <name_of_file> <destination>
+```
+
 In this case "destination" should be changed with destination’s path. For
 example if your working directory is "dir1", containing a directory "dir2"
 and a file "test", and you want to move "test" to "dir2", you should type:
+
 ```console
 mv test dir2
 ```
