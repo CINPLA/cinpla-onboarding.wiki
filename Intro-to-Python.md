@@ -3,6 +3,8 @@ Python is a modern programming language which has become extremely popular in th
 
 <img src="https://stackoverflow.blog/wp-content/uploads/2017/09/growth_major_languages-1-1400x1200.png" data-canonical-src="https://stackoverflow.blog/wp-content/uploads/2017/09/growth_major_languages-1-1400x1200.png" width="600" vspace="50"/>
 
+Image via [Stackoverflow](https://stackoverflow.blog/2017/09/06/incredible-growth-python/)
+
 ## Contents
 
 * [01. Basic data types and operations (numbers, strings) ](http://nbviewer.jupyter.org/github/CINPLA/python-lectures/blob/master/intro-to-python/01.ipynb)
